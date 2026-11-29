@@ -2,6 +2,8 @@
 
 **Offensive Security Research Tool for Vodafone Station Routers**
 
+**Note:** This toolkit is based on my own reverse-engineering research of the Vodafone Station router's backend. It has been tested and verified against firmware version `01.05.069.14.EURO.PC20`.
+
 A specialized security-testing toolkit focused exclusively on the web authentication behavior of **Vodafone Station routers**.
 
 The project can identify potentially affected routers, extract relevant SJCL configuration, capture authentication material from authorized network traffic, and perform offline password analysis.
