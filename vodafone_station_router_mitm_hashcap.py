@@ -257,6 +257,6 @@ print(r"""
 
 print("@ Starting Vodafone Station Router MiTM Hash capture on " + iface + " gateway: " + router + " ... - Project Unknown\n")
 try:
-	sniff(iface=iface, filter="tcp", prn=process_packet) # HTTPs is getting sslstripped
+	sniff(iface=iface, filter="tcp", prn=process_packet)
 except KeyboardInterrupt:
 	pass
