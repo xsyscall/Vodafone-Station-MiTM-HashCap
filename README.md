@@ -8,6 +8,8 @@ Some people might consider this code fragile, but it actually isn't. It has been
 
 A specialized security-testing toolkit focused exclusively on the web authentication behavior of **Vodafone Station routers**.
 
+**Note:** ARP spoofing is not performed by this tool. The tool exclusively handles network traffic inspection and authentication material capture. Establishing the MITM position and configuring packet forwarding are external prerequisites and must be handled separately.
+
 The project can identify potentially affected routers, extract relevant SJCL configuration, capture authentication material from authorized network traffic, and perform offline password analysis.
 
 > **For authorized security testing and research only. Test only routers and networks you own or have explicit permission to assess.**
