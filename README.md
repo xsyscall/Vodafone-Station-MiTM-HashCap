@@ -4,7 +4,7 @@
 
 **Note:** This toolkit is based on my own reverse-engineering research of the Vodafone Station router's backend. It has been tested and verified against firmware version `01.05.069.14.EURO.PC20`.
 
-Some people might consider this code fragile, but it actually isn't. It has been specifically tailored to these routers and their respective backend responses.
+Some people might consider this code fragile, but it actually isn't. It has been specifically tailored to these routers and their respective backend responses. (Tested this on my own router countless times and it succeeded everytime)
 
 A specialized security-testing toolkit focused exclusively on the web authentication behavior of **Vodafone Station routers**.
 
