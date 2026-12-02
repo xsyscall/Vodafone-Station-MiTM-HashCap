@@ -7,7 +7,6 @@ import os
 import sys
 import json
 import hashlib
-import requests
 import argparse
 from scapy.all import *
 
